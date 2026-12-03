@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pending Requests Cleaner – Credits</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#7f1d1d 0%,#3b0709 45%,#1a0305 100%);color:#fff1f1;font:15px/1.6 "Segoe UI",system-ui,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 20px 60px}
+  .badge{display:inline-block;padding:6px 14px;border:1px solid #f87171;border-radius:999px;background:rgba(220,38,38,.25);color:#fecaca;font-size:12px;font-weight:700;letter-spacing:.08em}
+  header{text-align:center;margin-bottom:28px}
+  header img{width:72px;height:72px;border-radius:16px;margin:18px 0 8px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+  h1{margin:6px 0 8px;font-size:34px;color:#fff}
+  .sub{color:#fecaca;margin:0}
+  .card{background:rgba(0,0,0,.3);border:1px solid rgba(248,113,113,.35);border-radius:16px;padding:22px 24px;margin-bottom:18px}
+  .card h2{margin:0 0 10px;font-size:18px;color:#fff}
+  .card p{margin:0;color:#f5d0d0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .item{background:rgba(0,0,0,.28);border:1px solid rgba(248,113,113,.3);border-radius:12px;padding:14px 16px}
+  .item h3{margin:0 0 4px;font-size:14px;color:#fca5a5}
+  .item p{margin:0;font-size:13px;color:#f5d0d0}
+  ul{margin:0;padding-left:20px;color:#f5d0d0}
+  li{margin-bottom:8px}
+  li b{color:#fff}
+  code{background:rgba(0,0,0,.4);padding:1px 6px;border-radius:5px;color:#fecaca;font-size:13px}
+  footer{text-align:center;color:#fecaca;font-size:13px;margin-top:26px}
+  footer a{color:#fff;font-weight:600}
+  .note{font-size:12px;color:#d9a3a3;margin-top:10px}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="badge">MANIFEST V3 • USER-INITIATED</span>
+    <div><img src="icons/icon128.png" alt="Pending Requests Cleaner icon"></div>
+    <h1>Pending Requests Cleaner v1.3.4</h1>
+    <p class="sub">Cancel your pending Facebook friend requests in bulk, with safe adjustable delays.</p>
+  </header>
+
+  <section class="card">
+    <h2>How It Works</h2>
+    <p>Open <code>facebook.com/friends/requests</code>, click the extension icon to show the control panel, press Open list, then Start and confirm. The tool clicks Cancel on your own sent requests one at a time, with randomized delays and batch pauses. Press Stop whenever you like.</p>
+  </section>
+
+  <section class="card">
+    <h2>Core Capabilities</h2>
+    <div class="grid">
+      <div class="item"><h3>Adjustable Delays</h3><p>Set minimum and maximum delay between each cancellation.</p></div>
+      <div class="item"><h3>Batch Pauses</h3><p>Automatically rests between batches to stay gentle on Facebook.</p></div>
+      <div class="item"><h3>Warning Detection</h3><p>Stops itself if Facebook shows a rate-limit or block message.</p></div>
+      <div class="item"><h3>Live Stats &amp; Log</h3><p>Track cancelled, failed and elapsed time in real time.</p></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Privacy &amp; Permissions</h2>
+    <ul>
+      <li><b>100% local:</b> no external servers, analytics or tracking. Nothing leaves your browser.</li>
+      <li><b>User-initiated:</b> nothing runs until you click the icon, press Start and confirm.</li>
+      <li><b>Minimal permissions:</b> <code>activeTab</code> and <code>scripting</code> to show the panel on the Facebook tab you are viewing, and <code>storage</code> to remember your settings.</li>
+      <li><b>Use responsibly:</b> start with slower settings. Facebook may limit accounts that perform many actions quickly.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <div>Pending Requests Cleaner v1.3.4 — Developed by ❤️ <b>Yashvir Gaming</b></div>
+    <div><a href="https://github.com/YashvirGaming/fb-sent-requests-canceller" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    <div class="note">Not affiliated with, endorsed by or sponsored by Meta Platforms, Inc. Facebook is a trademark of Meta Platforms, Inc.</div>
+  </footer>
+</div>
+</body>
+</html>
