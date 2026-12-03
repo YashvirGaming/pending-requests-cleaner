@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pending Requests Cleaner – Cancel pending Facebook friend requests in bulk</title>
+<meta name="description" content="A Chrome extension that cancels your pending Facebook friend requests in bulk, with adjustable delays and batch pauses. Runs only when you click it.">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#7f1d1d 0%,#3b0709 45%,#1a0305 100%);color:#fff1f1;font:16px/1.7 "Segoe UI",system-ui,sans-serif}
+  .wrap{max-width:820px;margin:0 auto;padding:48px 20px 60px}
+  header{text-align:center;margin-bottom:32px}
+  header img{width:96px;height:96px;margin-bottom:10px}
+  h1{margin:0 0 8px;font-size:38px;color:#fff}
+  .sub{margin:0 auto;max-width:560px;color:#fecaca;font-size:18px}
+  .btns{margin-top:22px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:10px 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px}
+  .btn.main{background:#fff1f1;color:#991b1b}
+  .btn.alt{border:1px solid #f87171;color:#fecaca}
+  .card{background:rgba(0,0,0,.3);border:1px solid rgba(248,113,113,.35);border-radius:16px;padding:22px 24px;margin-bottom:18px}
+  h2{margin:0 0 10px;font-size:20px;color:#fff}
+  p{margin:0 0 10px;color:#f5d0d0}
+  p:last-child{margin-bottom:0}
+  ol,ul{margin:0;padding-left:22px;color:#f5d0d0}
+  li{margin-bottom:6px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .item{background:rgba(0,0,0,.28);border:1px solid rgba(248,113,113,.3);border-radius:12px;padding:14px 16px}
+  .item h3{margin:0 0 4px;font-size:15px;color:#fca5a5}
+  .item p{font-size:14px}
+  code{background:rgba(0,0,0,.4);padding:1px 6px;border-radius:5px;color:#fecaca;font-size:14px}
+  a{color:#fff}
+  footer{text-align:center;color:#fecaca;font-size:13px;margin-top:26px}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:28px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icons/icon128.png" alt="Pending Requests Cleaner icon">
+    <h1>Pending Requests Cleaner</h1>
+    <p class="sub">Cancel your pending Facebook friend requests in bulk, with safe adjustable delays.</p>
+    <div class="btns">
+      <a class="btn main" href="https://github.com/YashvirGaming/pending-requests-cleaner">View on GitHub</a>
+      <a class="btn alt" href="privacy.html">Privacy Policy</a>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2>How it works</h2>
+    <ol>
+      <li>Open <code>facebook.com/friends/requests</code>.</li>
+      <li>Click the extension icon to show the control panel.</li>
+      <li>Press <b>Open list</b>, then <b>Start</b>, and confirm.</li>
+      <li>Press <b>Stop</b> whenever you like.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>Features</h2>
+    <div class="grid">
+      <div class="item"><h3>Adjustable delays</h3><p>Choose the minimum and maximum wait between cancellations.</p></div>
+      <div class="item"><h3>Batch pauses</h3><p>Rests between batches so it behaves gently.</p></div>
+      <div class="item"><h3>Warning detection</h3><p>Stops by itself if Facebook shows a limit or block message.</p></div>
+      <div class="item"><h3>Live stats and log</h3><p>See cancelled, failed and elapsed time as it runs.</p></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Privacy</h2>
+    <p>No accounts, no tracking, no external servers. Only your delay settings are saved, locally in your browser. Read the full <a href="privacy.html">privacy policy</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2>Support</h2>
+    <p>Found a problem? <a href="https://github.com/YashvirGaming/pending-requests-cleaner/issues">Open an issue on GitHub</a> and describe what the panel log shows.</p>
+  </section>
+
+  <footer>
+    <div>Developed by Yashvir Gaming</div>
+    <div>Not affiliated with, endorsed by or sponsored by Meta Platforms, Inc. Facebook is a trademark of Meta Platforms, Inc. Use responsibly and at your own risk.</div>
+  </footer>
+</div>
+</body>
+</html>
