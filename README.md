@@ -14,6 +14,9 @@
   <a href="https://github.com/YashvirGaming/pending-requests-cleaner/issues">Support</a>
 </p>
 
+
+<img width="1280" height="800" alt="image_91027500" src="https://github.com/user-attachments/assets/79cbbb74-a81d-4977-8749-8944b3f22820" />
+
 ---
 
 ## What it does
@@ -32,6 +35,10 @@ It never runs by itself. Nothing happens until you click the toolbar icon, press
 - Live counters for cancelled, failed and elapsed time, plus a log
 - Settings are remembered locally
 - No account, no ads, no tracking, no external servers
+
+<img width="1400" height="560" alt="image_b3f0d584" src="https://github.com/user-attachments/assets/86d3a398-1583-4a57-9d2d-d841fd6264b5" />
+
+---
 
 ## How to use
 
